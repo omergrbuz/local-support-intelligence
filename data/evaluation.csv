@@ -1,0 +1,16 @@
+review_id,review_text,expected_category,expected_sentiment
+E01,"Kargom üç gündür dağıtıma çıkarılmadı.",shipping,negative
+E02,"Siparişim henüz teslim edilmedi.",shipping,neutral
+E03,"Ürün harika fakat teslimat çok gecikti.",shipping,mixed
+E04,"Kredi kartımdan iki kez tahsilat yapılmış.",payment,negative
+E05,"Ödeme sırasında kartım sürekli reddediliyor.",payment,negative
+E06,"İade ettiğim ürünün ücreti hesabıma yatmadı.",refund,negative
+E07,"Ücretimin geri ödenmesini talep ediyorum.",refund,negative
+E08,"Ürünün kumaşı kaliteli ve dikişleri sağlam.",product_quality,positive
+E09,"Ürün kırık ve kullanılamaz halde geldi.",product_quality,negative
+E10,"Mobil uygulama sürekli hata veriyor.",technical,negative
+E11,"Web sitesinde hesabıma giriş yapamıyorum.",technical,negative
+E12,"Çağrı merkezi temsilcisi sorunumu hızlıca çözdü.",customer_service,positive
+E13,"Müşteri temsilcisi sorunumu çözmek için yardımcı olmadı.",customer_service,negative
+E14,"Mağazanız hafta sonları saat kaçta kapanıyor?",other,neutral
+E15,"Yeni kampanyanızın koşullarını öğrenmek istiyorum.",other,neutral

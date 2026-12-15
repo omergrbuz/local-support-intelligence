@@ -1,0 +1,23 @@
+{
+  "model": "qwen3.5:4b",
+  "dataset": "C:\\Users\\omerg\\local-support-intelligence\\data\\evaluation_holdout.csv",
+  "dataset_sha256": "d9ce2634bc9127097dd780c6ac440c77bae7b4e38e36f36318e139e5cdca1c79",
+  "dataset_size": 100,
+  "successful_predictions": 100,
+  "failed_predictions": 0,
+  "coverage": 1.0,
+  "prompt_sha256": "e6c98d63a918168fc53e2f75af8c3091263af408f79542c12a02da584cb75304",
+  "warmup_seconds_excluded": 8.3744,
+  "category_accuracy": 0.94,
+  "category_macro_f1": 0.9399,
+  "sentiment_accuracy": 0.82,
+  "sentiment_macro_f1": 0.8003,
+  "mixed_recall": 0.3462,
+  "mean_latency_seconds": 1.3451,
+  "median_latency_seconds": 1.3365,
+  "p95_latency_seconds": 1.4898,
+  "min_latency_seconds": 1.1773,
+  "max_latency_seconds": 1.7716,
+  "total_scored_inference_seconds": 134.5074,
+  "throughput_reviews_per_second": 0.7435
+}

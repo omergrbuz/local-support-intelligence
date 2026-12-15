@@ -1,0 +1,11 @@
+﻿review_id,review_text,category,sentiment,priority,summary,requires_human_review,status,error
+1,Ürün kaliteli fakat kargo çok geç geldi.,shipping,mixed,medium,Müşteri ürünün kalitesini olumlu değerlendirmiş ancak kargonun gecikmesini şikayet etmiştir.,False,success,
+2,Üründen hiç memnun kalmadım. Para iademin yapılmasını istiyorum.,refund,negative,high,Müşteri ürünün kalitesinden memnun kalmamış ve açıkça para iadesi talep etmektedir.,True,success,
+3,Ürün beklentimin üzerinde. Kalitesi gerçekten çok iyi.,product_quality,positive,low,Müşteri ürünün beklentilerin üzerinde olduğunu ve kalitesinin çok iyi olduğunu belirtiyor.,False,success,
+4,"Mobil uygulamanıza giriş yapamıyorum, sürekli hata veriyor.",technical,negative,high,Müşteri mobil uygulama üzerinden giriş yapamayı ve sürekli hata almayı bildiriyor.,True,success,
+5,Kredi kartımdan iki defa ödeme alınmış.,payment,negative,high,"Müşteri, kredi kartından iki kez ödeme alındığını bildirmektedir.",True,success,
+6,Ürünüm henüz elime ulaşmadı.,shipping,neutral,medium,Müşteri ürününün henüz teslimat almadığını bildirdi.,False,success,
+7,Müşteri hizmetlerinden çok memnun kaldım.,customer_service,positive,low,"Müşteri, müşteri hizmetlerinden oldukça memnun olduğunu belirtiyor.",False,success,
+8,Ürün bozuk geldi ve değiştirilmesini istiyorum.,product_quality,negative,medium,Müşteri ürünün bozuk olduğunu bildirdi ve değişim talemini iletmiştir.,False,success,
+9,İade işlemini başlattım ancak param hesabıma yatmadı.,refund,negative,high,Müşteri iade işlemini başlatmış olsa da para hesabına yatırılmadığını bildirmektedir.,True,success,
+10,Web siteniz çok yavaş çalışıyor.,technical,negative,medium,Müşteri web sitesinin çok yavaş çalıştığını bildirdi.,False,success,

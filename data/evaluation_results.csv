@@ -1,0 +1,16 @@
+﻿review_id,review_text,expected_category,predicted_category,expected_sentiment,predicted_sentiment,latency_seconds,status,category_correct,sentiment_correct
+E01,Kargom üç gündür dağıtıma çıkarılmadı.,shipping,shipping,negative,negative,1.63,success,True,True
+E02,Siparişim henüz teslim edilmedi.,shipping,shipping,neutral,neutral,1.17,success,True,True
+E03,Ürün harika fakat teslimat çok gecikti.,shipping,shipping,mixed,mixed,1.26,success,True,True
+E04,Kredi kartımdan iki kez tahsilat yapılmış.,payment,payment,negative,negative,1.22,success,True,True
+E05,Ödeme sırasında kartım sürekli reddediliyor.,payment,payment,negative,negative,1.23,success,True,True
+E06,İade ettiğim ürünün ücreti hesabıma yatmadı.,refund,refund,negative,negative,1.22,success,True,True
+E07,Ücretimin geri ödenmesini talep ediyorum.,refund,refund,negative,negative,1.13,success,True,True
+E08,Ürünün kumaşı kaliteli ve dikişleri sağlam.,product_quality,product_quality,positive,positive,1.35,success,True,True
+E09,Ürün kırık ve kullanılamaz halde geldi.,product_quality,product_quality,negative,negative,1.24,success,True,True
+E10,Mobil uygulama sürekli hata veriyor.,technical,technical,negative,negative,1.23,success,True,True
+E11,Web sitesinde hesabıma giriş yapamıyorum.,technical,technical,negative,negative,1.24,success,True,True
+E12,Çağrı merkezi temsilcisi sorunumu hızlıca çözdü.,customer_service,customer_service,positive,positive,1.26,success,True,True
+E13,Müşteri temsilcisi sorunumu çözmek için yardımcı olmadı.,customer_service,customer_service,negative,negative,1.32,success,True,True
+E14,Mağazanız hafta sonları saat kaçta kapanıyor?,other,other,neutral,neutral,1.17,success,True,True
+E15,Yeni kampanyanızın koşullarını öğrenmek istiyorum.,other,other,neutral,neutral,1.22,success,True,True

@@ -1,0 +1,23 @@
+{
+  "model": "gemma3:4b",
+  "dataset": "C:\\Users\\omerg\\local-support-intelligence\\data\\evaluation_holdout.csv",
+  "dataset_sha256": "d9ce2634bc9127097dd780c6ac440c77bae7b4e38e36f36318e139e5cdca1c79",
+  "dataset_size": 100,
+  "successful_predictions": 100,
+  "failed_predictions": 0,
+  "coverage": 1.0,
+  "prompt_sha256": "e6c98d63a918168fc53e2f75af8c3091263af408f79542c12a02da584cb75304",
+  "warmup_seconds_excluded": 1.646,
+  "category_accuracy": 0.91,
+  "category_macro_f1": 0.9105,
+  "sentiment_accuracy": 0.72,
+  "sentiment_macro_f1": 0.6583,
+  "mixed_recall": 0.0769,
+  "mean_latency_seconds": 1.2571,
+  "median_latency_seconds": 1.2418,
+  "p95_latency_seconds": 1.481,
+  "min_latency_seconds": 1.0517,
+  "max_latency_seconds": 1.6777,
+  "total_scored_inference_seconds": 125.7144,
+  "throughput_reviews_per_second": 0.7955
+}

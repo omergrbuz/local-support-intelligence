@@ -1,0 +1,101 @@
+﻿review_id,review_text,expected_category,expected_sentiment
+S01,Kargom üç gündür dağıtıma çıkarılmadı.,shipping,negative
+S02,Siparişim henüz teslim edilmedi.,shipping,neutral
+S03,Ürün güzel ama teslimat gerçekten çok gecikti.,shipping,mixed
+S04,Kargo firması paketi yanlış şubeye göndermiş.,shipping,negative
+S05,Paketim bugün sorunsuz ve zamanında ulaştı.,shipping,positive
+S06,Kargo takip ekranında iki gündür aynı bilgi görünüyor.,shipping,negative
+S07,Kurye adresime gelmeden teslim edilemedi bildirimi girmiş.,shipping,negative
+S08,"Teslimat beklediğimden erken gerçekleşti, teşekkürler.",shipping,positive
+S09,Kargom gecikmedi; söz verilen tarihte geldi.,shipping,positive
+S10,Paketin nerede olduğunu öğrenmek istiyorum.,shipping,neutral
+S11,Ürün zamanında ulaştı ama kutusu ezilmiş.,shipping,mixed
+S12,"Ürün kaliteli, fakat teslimat süreci çok kötüydü.",shipping,mixed
+S13,"Kargo görevlisi paketi komşuya bırakmış, bana haber verilmedi.",shipping,negative
+S14,Siparişim bugün kargoya verildi mi acaba?,shipping,neutral
+S15,"Kargom hâlâ gelmedi, artık beklemekten yoruldum.",shipping,negative
+P01,Kredi kartımdan aynı sipariş için iki kez ödeme alınmış.,payment,negative
+P02,Ödeme sırasında kartım sürekli reddediliyor.,payment,negative
+P03,Havale yaptım ama ödeme sistemde görünmüyor.,payment,negative
+P04,Ödeme işlemi hızlı ve sorunsuz tamamlandı.,payment,positive
+P05,Siparişimin toplam tutarını öğrenebilir miyim?,payment,neutral
+P06,Kartımdan çekilen tutar sipariş tutarından fazla.,payment,negative
+P07,Ödeme sayfası işlem sonunda hata verdi ve para çekilmiş görünüyor.,payment,negative
+P08,Kapıda ödeme seçeneğiniz bulunuyor mu?,payment,neutral
+P09,Taksit seçenekleri kullanışlı ama ödeme adımlarını anlamak zordu.,payment,mixed
+P10,Ödeme yaptım ama sistem tekrar ödeme yapmamı istiyor.,payment,negative
+P11,Faturadaki vergi ve toplam tutar bilgileri birbiriyle uyuşmuyor.,payment,negative
+P12,"Kartımdan para çekilmedi, sipariş de oluşturulmadı.",payment,negative
+P13,Ödeme ekranında kart bilgilerimi güvenle kaydedebiliyor muyum?,payment,neutral
+P14,Ödeme adımları anlaşılırdı ancak işlem ücreti beklediğimden yüksekti.,payment,mixed
+R01,İade ettiğim ürünün ücreti hesabıma hâlâ yatmadı.,refund,negative
+R02,Ücretimin geri ödenmesini talep ediyorum.,refund,negative
+R03,"İade süreci beklediğimden hızlı tamamlandı, teşekkür ederim.",refund,positive
+R04,Para iademin ne zaman yapılacağını öğrenebilir miyim?,refund,neutral
+R05,Ürünü iade ettim ama üç haftadır paramı alamadım.,refund,negative
+R06,"Ürünü beğenmedim; değişim değil, ücret iadesi istiyorum.",refund,negative
+R07,İade talebim onaylandı ve ücretim aynı gün yatırıldı.,refund,positive
+R08,Kusura bakmayın ama paramı geri alamadığım için tekrar yazıyorum.,refund,negative
+R09,İade koşullarınızda ücretin kaç günde yatırıldığı yazıyor mu?,refund,neutral
+R10,Kargo geciktiği için siparişi iptal edip paramı geri istiyorum.,refund,negative
+R11,İade işlemi kolaydı fakat geri ödeme beklediğimden uzun sürdü.,refund,mixed
+R12,"Ücret iadesi yerine hediye çeki tanımlanmış, paramı istiyorum.",refund,negative
+R13,İade başvurumun durumunu kontrol edebilir misiniz?,refund,neutral
+R14,İadem tamamlandı ancak bilgilendirme mesajı çok geç geldi.,refund,mixed
+Q01,Ürünün kumaşı kaliteli ve dikişleri sağlam.,product_quality,positive
+Q02,Ürün kırık geldi ve kullanılamıyor.,product_quality,negative
+Q03,Görseldeki renkten farklı bir ürün gönderilmiş.,product_quality,negative
+Q04,Ürünün malzeme kalitesi fiyatına göre oldukça iyi.,product_quality,positive
+Q05,Beklediğim kadar iyi değil ama tamamen kötü de sayılmaz.,product_quality,mixed
+Q06,Ürünün ölçüleri ve teknik özellikleri nelerdir?,product_quality,neutral
+Q07,İlk kullanımda fermuarı bozuldu.,product_quality,negative
+Q08,Ürün sağlam paketlenmiş ve kalitesi beklentimin üzerinde.,product_quality,positive
+Q09,Fotoğraflardaki ürünle gelen ürün aynı görünmüyor.,product_quality,negative
+Q10,"Ürünü henüz kullanmadım, dayanıklılığı hakkında yorum yapamıyorum.",product_quality,neutral
+Q11,"Dikişleri açılmış, bu kalite kontrolünden nasıl geçmiş?",product_quality,negative
+Q12,Ürün fena değil; ancak bu fiyata daha iyisini beklerdim.,product_quality,mixed
+Q13,"Rengi, dokusu ve işçiliği gerçekten çok başarılı.",product_quality,positive
+Q14,Kutudan çıkan parçanın yüzeyinde çizikler var.,product_quality,negative
+Q15,Ürün ölçülerini beden tablosunda bulamadım; ölçüsü kaç santimetre?,product_quality,neutral
+T01,Mobil uygulama sürekli hata veriyor ve açılmıyor.,technical,negative
+T02,Web sitesinde hesabıma giriş yapamıyorum.,technical,negative
+T03,Şifremi sıfırlama bağlantısı çalışmıyor.,technical,negative
+T04,Uygulamanın yeni sürümü daha hızlı ve kullanışlı olmuş.,technical,positive
+T05,Hesabımı başka bir cihazda da kullanabilir miyim?,technical,neutral
+T06,Sepete ürün ekleyince sayfa donup kalıyor.,technical,negative
+T07,"Siteye girişte hata almıyorum artık, teşekkürler.",technical,positive
+T08,Ödeme sayfası açılmıyor; farklı tarayıcıda da denedim.,technical,negative
+T09,Uygulamadaki yazı boyutunu nereden değiştirebilirim?,technical,neutral
+T10,Bildirimler bazen geliyor bazen hiç görünmüyor.,technical,negative
+T11,Güncellemeden sonra uygulama daha kararlı çalışıyor.,technical,positive
+T12,İnternet bağlantım var ama sizin siteniz açılmıyor.,technical,negative
+T13,Arayüzü beğendim ama sipariş geçmişi sayfası açılmıyor.,technical,mixed
+T14,Sipariş geçmişimi uygulamada nereden görebilirim?,technical,neutral
+C01,Çağrı merkezi temsilcisi sorunumu hızlıca çözdü.,customer_service,positive
+C02,Müşteri temsilcisi sürekli sözümü kesti ve yardımcı olmadı.,customer_service,negative
+C03,Destek ekibine nasıl ulaşabilirim?,customer_service,neutral
+C04,Canlı destek ekibiniz çok ilgili ve nazikti.,customer_service,positive
+C05,"Üç kez aradım, her seferinde başka birine aktarıldım ve çözüm bulamadım.",customer_service,negative
+C06,Temsilci nazikti fakat soruma net bir cevap alamadım.,customer_service,mixed
+C07,Müşteri hizmetleri hafta sonu da çalışıyor mu?,customer_service,neutral
+C08,Destek ekibi hızlı yanıt verdi ama sorunuma çözüm bulamadı.,customer_service,mixed
+C09,"Beni yarım saat hatta beklettiler, sonra telefon kapandı.",customer_service,negative
+C10,Canlı destekten geri dönüş bekliyorum.,customer_service,neutral
+C11,Sorunumu anlattım ama temsilci hiç dinlememiş gibi aynı cevabı verdi.,customer_service,negative
+C12,İlk temsilci yardımcı olamadı ama ikinci temsilci konuyu çözdü.,customer_service,mixed
+C13,Çalışanınız çok sabırlıydı ve tüm sorularımı yanıtladı.,customer_service,positive
+C14,Müşteri hizmetlerine bağlanmak için hangi numarayı aramalıyım?,customer_service,neutral
+O01,Mağazanız hafta sonları saat kaçta kapanıyor?,other,neutral
+O02,Yeni kampanyanızın koşullarını öğrenmek istiyorum.,other,neutral
+O03,Ürünlerinizin çevre dostu ambalaj kullanmasını takdir ediyorum.,other,positive
+O04,Bu markanın geçmişi hakkında bilgi verebilir misiniz?,other,neutral
+O05,Kampanyanız sayesinde çok uygun fiyata alışveriş yaptım.,other,positive
+O06,Mağazanızın konumunu ve otopark bilgisini paylaşır mısınız?,other,neutral
+O07,Bülten aboneliğinden çıkmak istiyorum.,other,neutral
+O08,Yeni koleksiyonunuzun tasarımlarını çok beğendim.,other,positive
+O09,"Kampanya şartları sayfada açık yazmıyor, bu çok kafa karıştırıcı.",other,negative
+O10,Kurumsal satış ve toplu alım hakkında bilgi alabilir miyim?,other,neutral
+O11,"Mağaza çalışanları değil, markanızın sosyal sorumluluk çalışmalarını merak ediyorum.",other,neutral
+O12,İndirim kodunu kullanmak kolaydı ama kampanya indirimi beklediğimden düşüktü.,other,mixed
+O13,Üyelik avantajlarınızın kapsamı nedir?,other,neutral
+O14,"Kampanyada belirtilen koşullar sonradan değişti, bundan hiç hoşlanmadım.",other,negative
