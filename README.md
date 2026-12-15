@@ -187,7 +187,7 @@ The local SQLite database (`analysis.db`) is generated for application use and i
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/local-support-intelligence.git
+git clone https://github.com/omergrbuz/local-support-intelligence.git
 cd local-support-intelligence
 ```
 
